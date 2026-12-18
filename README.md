@@ -4,9 +4,9 @@ BUAN / ECON 381 final project. An offline, interactive activity compares seven r
 
 The activity contains Parts 0–9. The [one-page proposal](output/pdf/dataset-proposal-f1-cybersecurity.pdf), [codebook](codebook.md), [numerical methods](methods.md), [prompt log](prompt-log.md) and [acceptance report](verification/acceptance-report.json) accompany it. The prompt log records the use of OpenAI Codex and distinguishes the student's writing from editing and technical help.
 
-## Publication
+## Project links
 
-This local review copy has no public links yet. The repository and live GitHub Pages links will be added after publication and a signed-out check.
+**[Open the interactive activity](https://kdacunha-byte.github.io/buan381-project/)** · [View the GitHub repository](https://github.com/kdacunha-byte/buan381-project)
 
 ## What the public copy contains
 
