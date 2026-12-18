@@ -1,0 +1,168 @@
+{
+  "f1": {
+    "session_key": 9472,
+    "event": "2024 Bahrain Grand Prix race, 2 March 2024",
+    "original_rows": 1129,
+    "usable_rows": 1006,
+    "audit": [
+      {
+        "rule": "Original lap records",
+        "remaining": 1129,
+        "removed": 0
+      },
+      {
+        "rule": "Require complete positive lap duration and start timestamp",
+        "removed": 0,
+        "remaining": 1129
+      },
+      {
+        "rule": "Exclude standing-start lap 1",
+        "removed": 20,
+        "remaining": 1109
+      },
+      {
+        "rule": "Exclude documented pit-entry and pit-exit laps",
+        "removed": 85,
+        "remaining": 1024
+      },
+      {
+        "rule": "Exclude laps overlapping any yellow-flag interval",
+        "removed": 18,
+        "remaining": 1006
+      },
+      {
+        "rule": "Require known tyre age, compound and team",
+        "removed": 0,
+        "remaining": 1006
+      }
+    ],
+    "output": "lap_duration",
+    "numeric_inputs": [
+      "lap_number",
+      "tyre_age"
+    ],
+    "categorical_inputs": [
+      "compound",
+      "team_name"
+    ],
+    "candidate_input_correlations": {
+      "lap_number": -0.6532987120589723,
+      "tyre_age": 0.007803820060268048
+    },
+    "key_input": "lap_number",
+    "unique_numeric_values": {
+      "lap_number": 55,
+      "tyre_age": 29
+    },
+    "compound_counts": {
+      "HARD": 729,
+      "SOFT": 277
+    },
+    "drivers": 20,
+    "teams": 10,
+    "flag_intervals": [
+      [
+        "2024-03-02 15:03:59+00:00",
+        "2024-03-02 15:04:03+00:00"
+      ],
+      [
+        "2024-03-02 15:04:29+00:00",
+        "2024-03-02 15:04:36+00:00"
+      ],
+      [
+        "2024-03-02 15:19:07+00:00",
+        "2024-03-02 15:19:58+00:00"
+      ]
+    ],
+    "rainfall_detected": false,
+    "target_min_seconds": 92.608,
+    "target_max_seconds": 101.47,
+    "scope_limit": "Random row splits assess interpolation among this race's eligible laps. Repeated drivers/laps are dependent; this is not validation for future races or a causal tyre-effect estimate."
+  },
+  "cyber": {
+    "original_rows": 235795,
+    "original_label_counts": {
+      "1": 134850,
+      "0": 100945
+    },
+    "eligible_domain_rows": 220086,
+    "audit": [
+      {
+        "rule": "Original observations",
+        "removed": 0,
+        "remaining": 235795
+      },
+      {
+        "rule": "Exclude URLs with conflicting labels",
+        "removed": 0,
+        "remaining": 235795
+      },
+      {
+        "rule": "Retain first record per exact URL",
+        "removed": 425,
+        "remaining": 235370
+      },
+      {
+        "rule": "Require recorded domain",
+        "removed": 0,
+        "remaining": 235370
+      },
+      {
+        "rule": "Retain first record per normalized recorded domain",
+        "removed": 15284,
+        "remaining": 220086
+      },
+      {
+        "rule": "Require valid labels and four complete predictors",
+        "removed": 0,
+        "remaining": 220086
+      }
+    ],
+    "source_label_definition": "Original label=1 legitimate, label=0 phishing",
+    "project_label_definition": "phishing=1-original label, so phishing=1 and legitimate=0",
+    "numeric_inputs": [
+      "host_length",
+      "NoOfSubDomain",
+      "host_digit_count",
+      "host_hyphen_count"
+    ],
+    "categorical_inputs": [],
+    "sampling_seed": 381,
+    "sample_rows": 2000,
+    "sample_class_counts": {
+      "0": 1225,
+      "1": 775
+    },
+    "minority_share": 0.3875,
+    "feature_screening": {
+      "unique_values": {
+        "host_length": 58,
+        "NoOfSubDomain": 6,
+        "host_digit_count": 23,
+        "host_hyphen_count": 9
+      },
+      "positive_digit_count_by_class": {
+        "false": {
+          "0": 1187,
+          "1": 477
+        },
+        "true": {
+          "0": 38,
+          "1": 298
+        }
+      },
+      "positive_hyphen_count_by_class": {
+        "false": {
+          "0": 1143,
+          "1": 516
+        },
+        "true": {
+          "0": 82,
+          "1": 259
+        }
+      },
+      "excluded_inputs": "HTTPS, URL path/length and derived reputation or similarity scores are excluded because of collection artifacts or unclear leakage provenance. No live URL is fetched."
+    },
+    "scope_limit": "One row per recorded domain reduces repeated-host leakage; related subdomains can still share a parent domain. Results describe this curated historical dataset, not current live-web prevalence."
+  }
+}
