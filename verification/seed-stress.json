@@ -1,0 +1,44 @@
+[
+  [
+    "f1",
+    10,
+    "Multivariate linear",
+    "0.4782",
+    "0.4983"
+  ],
+  [
+    "cyber",
+    10,
+    "k-nearest neighbors",
+    "77.50%",
+    "78.17%"
+  ],
+  [
+    "f1",
+    42,
+    "Multivariate linear",
+    "0.5004",
+    "0.4612"
+  ],
+  [
+    "cyber",
+    42,
+    "Logit",
+    "76.00%",
+    "76.17%"
+  ],
+  [
+    "f1",
+    381,
+    "Multivariate linear",
+    "0.4969",
+    "0.4493"
+  ],
+  [
+    "cyber",
+    381,
+    "k-nearest neighbors",
+    "77.36%",
+    "79.67%"
+  ]
+]

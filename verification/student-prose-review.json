@@ -1,0 +1,42 @@
+{
+  "part": "1",
+  "team_claim": {
+    "lowest_median_team": "Red Bull Racing",
+    "median_seconds": 95.783,
+    "assessment": "Supports Red Bull being among the fastest teams in this race; not a causal or future-race claim."
+  },
+  "drop_windows": [
+    {
+      "laps": [
+        11,
+        16
+      ],
+      "field_median_at_start": 98.3165,
+      "field_median_at_end": 97.346,
+      "new_stints_starting_in_window": 16
+    },
+    {
+      "laps": [
+        32,
+        37
+      ],
+      "field_median_at_start": 96.935,
+      "field_median_at_end": 95.833,
+      "new_stints_starting_in_window": 12
+    }
+  ],
+  "late_race_pattern": {
+    "lap_43_median_seconds": 95.295,
+    "lap_57_median_seconds": 96.029,
+    "assessment": "A late-race increase is visible; tyre degradation is plausible but is not isolated by this scatterplot."
+  },
+  "interpretation_notes": [
+    "Pit-in and pit-out laps are excluded; the plot shows subsequent eligible laps on newer tyres.",
+    "Team associations can reflect car, driver, strategy and other factors. The plot does not identify constructor performance as a causal effect."
+  ],
+  "control_guide_review": {
+    "dropdown_descriptions": "Match the implemented controls.",
+    "interpretation_note_added": "These plots describe associations in the observed laps. Tyre age, compound, team, driver and race conditions vary together, so the plots do not isolate a causal tyre or constructor effect. Pit-in and pit-out laps are excluded.",
+    "edits": "Grammar and wording of comparisons only. Original wording appears in the prompt log."
+  }
+}

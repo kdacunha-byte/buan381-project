@@ -1,0 +1,234 @@
+{
+  "activitySha256": "32556637d2fde16c844480d2a5e7d9bb4f4cbc373dbdd4e6d0b3da693ef57f97",
+  "generatedAt": "2026-12-17T21:08:51.266Z",
+  "browser": "Google Chrome (Playwright)",
+  "offline": true,
+  "preview": {
+    "url": "http://127.0.0.1:3810/",
+    "status": 200
+  },
+  "counts": {
+    "f1": {
+      "rows": 1006,
+      "columns": 7
+    },
+    "cyber": {
+      "rows": 2000,
+      "columns": 7
+    }
+  },
+  "checks": [
+    {
+      "name": "f1 seed reproduces partition",
+      "pass": true
+    },
+    {
+      "name": "f1 partitions cover each row exactly once",
+      "pass": true
+    },
+    {
+      "name": "f1 all fits converge",
+      "pass": true
+    },
+    {
+      "name": "f1 λ = 0 matches 54 baseline coefficients exactly",
+      "pass": true
+    },
+    {
+      "name": "cyber seed reproduces partition",
+      "pass": true
+    },
+    {
+      "name": "cyber partitions cover each row exactly once",
+      "pass": true
+    },
+    {
+      "name": "cyber all fits converge",
+      "pass": true
+    },
+    {
+      "name": "cyber λ = 0 matches 30 baseline coefficients exactly",
+      "pass": true
+    },
+    {
+      "name": "All exported numeric values finite",
+      "pass": true
+    },
+    {
+      "name": "No browser errors",
+      "pass": true
+    },
+    {
+      "name": "No external requests while offline",
+      "pass": true
+    },
+    {
+      "name": "All 2734 browser values match reference to 3 significant digits",
+      "pass": true
+    },
+    {
+      "name": "Exported browser partitions exactly match replication input",
+      "pass": true
+    },
+    {
+      "name": "Seed locks initially unchecked",
+      "pass": true
+    },
+    {
+      "name": "Ten numbered parts with all student explanations and the complete closing comparison",
+      "pass": true
+    },
+    {
+      "name": "Full collapsed replication.R matches the separate script",
+      "pass": true
+    },
+    {
+      "name": "Full collapsed replication.py matches the separate script",
+      "pass": true
+    },
+    {
+      "name": "f1 data card defines all seven columns",
+      "pass": true
+    },
+    {
+      "name": "f1 distributions and summaries for all model variables",
+      "pass": true
+    },
+    {
+      "name": "f1 benchmark and tuning summaries include all models and improvement verdicts",
+      "pass": true
+    },
+    {
+      "name": "cyber data card defines all seven columns",
+      "pass": true
+    },
+    {
+      "name": "cyber distributions and summaries for all model variables",
+      "pass": true
+    },
+    {
+      "name": "cyber benchmark and tuning summaries include all models and improvement verdicts",
+      "pass": true
+    },
+    {
+      "name": "Displayed frequencies and shares match all 14 exported category levels",
+      "pass": true
+    },
+    {
+      "name": "All 85 pooled bars and 86 class-specific bars match the numeric report",
+      "pass": true
+    },
+    {
+      "name": "All ten team labels are separated vertically",
+      "pass": true
+    },
+    {
+      "name": "f1 grouped settings, CV and holdout metrics and verdicts match every tuned fit",
+      "pass": true
+    },
+    {
+      "name": "cyber grouped settings, CV and holdout metrics and verdicts match every tuned fit",
+      "pass": true
+    },
+    {
+      "name": "Partition shows 1400 blue dots and 600 red triangles. Model boundaries can be overlaid or hidden",
+      "pass": true
+    },
+    {
+      "name": "Changing the boundary axes redraws the partition",
+      "pass": true
+    },
+    {
+      "name": "lpm confusion matrix covers the 600 holdout rows",
+      "pass": true
+    },
+    {
+      "name": "logit confusion matrix covers the 600 holdout rows",
+      "pass": true
+    },
+    {
+      "name": "probit confusion matrix covers the 600 holdout rows",
+      "pass": true
+    },
+    {
+      "name": "knn confusion matrix covers the 600 holdout rows",
+      "pass": true
+    },
+    {
+      "name": "All four ROC points move. KNN at 40% has TN 266, FP 92, FN 75, TP 167",
+      "pass": true
+    },
+    {
+      "name": "KNN at 50% has TN 336, FP 22, FN 109, TP 133",
+      "pass": true
+    },
+    {
+      "name": "Polynomial coefficient coordinates can be selected",
+      "pass": true
+    },
+    {
+      "name": "Partition download contains actual browser assignments",
+      "pass": true
+    },
+    {
+      "name": "Threshold updates confusion matrix",
+      "pass": true
+    },
+    {
+      "name": "Locked seed reproduces benchmark",
+      "pass": true
+    },
+    {
+      "name": "Unlocked repartition changes visible seed and rows",
+      "pass": true
+    },
+    {
+      "name": "Restore defaults reproduces original results",
+      "pass": true
+    },
+    {
+      "name": "Changing knots refits spline with correct parameter count",
+      "pass": true
+    },
+    {
+      "name": "Ten-fold classification fitting converges",
+      "pass": true
+    },
+    {
+      "name": "Tuning summaries recalculate after knot and fold changes",
+      "pass": true
+    },
+    {
+      "name": "Seeds 10, 42 and 381 complete both benchmarks",
+      "pass": true
+    },
+    {
+      "name": "Reload reproduces full numeric report",
+      "pass": true
+    },
+    {
+      "name": "Reload reproduces the rows and folds for both datasets",
+      "pass": true
+    },
+    {
+      "name": "No page-level horizontal overflow at 390px",
+      "pass": true
+    },
+    {
+      "name": "All controls remain error-free",
+      "pass": true
+    },
+    {
+      "name": "Both grouped comparison tables fit on a 390px screen",
+      "pass": true
+    },
+    {
+      "name": "Local preview returns HTTP 200",
+      "pass": true
+    }
+  ],
+  "browserErrors": [],
+  "networkRequests": [],
+  "numericComparisons": 2734,
+  "maximumAbsoluteDifference": 1.0658141036401503e-14
+}

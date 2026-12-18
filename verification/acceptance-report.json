@@ -1,0 +1,159 @@
+{
+  "generated_at_utc": "2026-12-18T00:37:18.767742+00:00",
+  "scope": "Local activity at defaults. Publication and instructor approval are separate checks.",
+  "activity_sha256": "32556637d2fde16c844480d2a5e7d9bb4f4cbc373dbdd4e6d0b3da693ef57f97",
+  "tested_file_matches": true,
+  "browser_partition_matches_replication_input": true,
+  "comparisons": {
+    "browser versus JavaScript": {
+      "pass": true,
+      "count": 2734,
+      "maximum_absolute_difference": 1.0658141036401503e-14,
+      "failures": []
+    },
+    "browser versus R": {
+      "pass": true,
+      "count": 2734,
+      "maximum_absolute_difference": 7.855263106648636e-09,
+      "failures": []
+    },
+    "browser versus Python": {
+      "pass": true,
+      "count": 2734,
+      "maximum_absolute_difference": 9.927603628057113e-09,
+      "failures": []
+    },
+    "R versus Python": {
+      "pass": true,
+      "count": 2734,
+      "maximum_absolute_difference": 2.072340521408478e-09,
+      "failures": []
+    }
+  },
+  "lambda_zero_identity": {
+    "JavaScript": {
+      "pass": true,
+      "coefficients_checked": 84
+    },
+    "browser": {
+      "pass": true,
+      "coefficients_checked": 84
+    },
+    "R": {
+      "pass": true,
+      "coefficients_checked": 84
+    },
+    "Python": {
+      "pass": true,
+      "coefficients_checked": 84
+    }
+  },
+  "raw_source_hashes_unchanged": {
+    "phiusiil_public.csv": true,
+    "openf1_2024_bahrain_sessions.json": true,
+    "openf1_2024_bahrain_laps.json": true,
+    "openf1_2024_bahrain_stints.json": true,
+    "openf1_2024_bahrain_pit.json": true,
+    "openf1_2024_bahrain_drivers.json": true,
+    "openf1_2024_bahrain_race_control.json": true,
+    "openf1_2024_bahrain_weather.json": true,
+    "phiusiil_original.zip": true,
+    "PhiUSIIL_Phishing_URL_Dataset.csv": true
+  },
+  "browser_checks_pass": true,
+  "phiusiil_source_check": {
+    "numeric_rows": 235795,
+    "numeric_sha256": "de630069b9d387b138aa218934c930ed3ae008441a609c90de4dbd1ac1194f92",
+    "original_archive_available_at_verification": true,
+    "original_csv_available_at_verification": true
+  },
+  "checked_default_numeric_claims": {
+    "F1 baseline CV RMSE 0.478165": true,
+    "F1 baseline holdout RMSE 0.498252": true,
+    "Part 9 F1 holdout RMSE rounds to 0.4983 seconds": true,
+    "F1 lasso tuned lambda 0.001": true,
+    "F1 lasso CV RMSE 0.478153": true,
+    "F1 lasso holdout RMSE 0.498941": true,
+    "Cyber baseline CV accuracy 77.50%": true,
+    "Cyber baseline holdout accuracy 78.17%": true,
+    "Cyber baseline holdout AUC 0.7992": true,
+    "Cyber tuned k 25": true,
+    "KNN five fewer false positives": true,
+    "KNN two more missed phishing URLs": true,
+    "Part 9 KNN at 40% catches 34 more phishing URLs": true,
+    "Part 9 KNN at 40% flags 70 more legitimate URLs": true,
+    "Cyber tuned CV accuracy 78.07%": true,
+    "Cyber tuned holdout accuracy 78.67%": true,
+    "Cyber tuned holdout AUC 0.793896": true,
+    "Cyber tuned sensitivity 54.13%": true,
+    "Data cards and approved sample are consistent": true,
+    "Default seeds, folds and split counts": true,
+    "Part 1 key input and Red Bull median": true,
+    "Part 1 lap windows": true,
+    "Part 2 spline parameters and KNN example": true,
+    "Part 3 F1 winner and rounded CV RMSE": true,
+    "Part 4 degree 4 ridge endpoints": true,
+    "Part 4 lasso holdout quotes": true,
+    "Part 5 phishing count and feature overlap": true,
+    "Part 6 class coding": true,
+    "Part 7 benchmark and AUC winners": true,
+    "Part 7 logit and probit tie in accuracy": true,
+    "Part 7 holdout counts and rates at both thresholds": true,
+    "Part 8 benchmark and tuned accuracy and AUC": true,
+    "Part 9 recommendation settings and costs": true
+  },
+  "distribution_checks": {
+    "category_levels": 14,
+    "pooled_bins": 85,
+    "class_specific_counts": 86,
+    "values_checked_per_export": 369,
+    "exact_count_agreement": true
+  },
+  "threshold_counts_TN_FP_FN_TP": {
+    "50%": [
+      336,
+      22,
+      109,
+      133
+    ],
+    "40%": [
+      266,
+      92,
+      75,
+      167
+    ]
+  },
+  "acceptance_tests": [
+    {
+      "test": 1,
+      "name": "Offline file with no console errors",
+      "status": "PASS"
+    },
+    {
+      "test": 2,
+      "name": "Same seed and reload reproduce partition and benchmark",
+      "status": "PASS"
+    },
+    {
+      "test": 3,
+      "name": "Browser coefficients and errors match both scripts",
+      "status": "PASS"
+    },
+    {
+      "test": 4,
+      "name": "Lambda zero reproduces unregularized coefficients",
+      "status": "PASS"
+    },
+    {
+      "test": 5,
+      "name": "Independent R and Python agree",
+      "status": "PASS"
+    },
+    {
+      "test": 6,
+      "name": "Quoted numerical claims match the activity",
+      "status": "PASS"
+    }
+  ],
+  "local_checks_pass": true
+}

@@ -1,0 +1,15 @@
+task,variable,value,label,count,share
+f1,team_name,Alpine,Alpine,99,0.09840954274353876
+f1,team_name,Aston Martin,Aston Martin,103,0.10238568588469185
+f1,team_name,Ferrari,Ferrari,102,0.10139165009940358
+f1,team_name,Haas F1 Team,Haas F1 Team,98,0.09741550695825049
+f1,team_name,Kick Sauber,Kick Sauber,101,0.10039761431411531
+f1,team_name,McLaren,McLaren,102,0.10139165009940358
+f1,team_name,Mercedes,Mercedes,102,0.10139165009940358
+f1,team_name,RB,RB,100,0.09940357852882704
+f1,team_name,Red Bull Racing,Red Bull Racing,101,0.10039761431411531
+f1,team_name,Williams,Williams,98,0.09741550695825049
+f1,compound,HARD,HARD,729,0.7246520874751491
+f1,compound,SOFT,SOFT,277,0.2753479125248509
+cyber,phishing,0,legitimate,1225,0.6125
+cyber,phishing,1,phishing,775,0.3875
